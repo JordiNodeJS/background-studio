@@ -9,6 +9,9 @@ const nextConfig: NextConfig = {
     ignoreDuringBuilds: true,
   },
   images: {
+    // Sin optimización: la app usa <img> normales, no next/image; esto
+    // cierra el endpoint /_next/image para picsum.photos.
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: 'https',
